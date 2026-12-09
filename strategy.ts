@@ -71,7 +71,7 @@ export const DEFAULT_PARAMS: Params = {
   minBuySol: 0.05,
   buySlipBps: 1500,
   takeProfit: 0.15,
-  stopLoss: 0.08,
+  stopLoss: 0.02,
   trailDrop: 0.22,
   trailArm: 0.12,
   maxHoldSlots: 900,
